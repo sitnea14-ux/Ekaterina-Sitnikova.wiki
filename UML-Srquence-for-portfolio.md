@@ -10,7 +10,7 @@ UML Sequence диаграмма работы протокола OAuth 2.0 и Ope
 https://editor.plantuml.com/
 
 **Исходный код**
-```
+```plantuml
 @startuml
 title "Работа протокола oAuth 2.0 и openIDconnect на примере видеосервиса"
 
